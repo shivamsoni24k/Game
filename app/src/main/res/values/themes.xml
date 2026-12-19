@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.RangNaag" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/game_bg</item>
+        <item name="android:statusBarColor">@color/game_bg</item>
+        <item name="android:navigationBarColor">@color/game_bg</item>
+    </style>
+    <color name="game_bg">#14112B</color>
+</resources>
